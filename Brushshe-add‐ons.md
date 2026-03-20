@@ -18,4 +18,32 @@ def register(brushshe):
     brushshe.draw_line(100, 100, 200, 200)
 ```
 
+## Supported functions
+
++ **draw_line(x1, y1, x2, y2)**
+
++ **undo()**
+
++ **redo()**
+
++ **new_picture(color, mode)**
+
+```python
+brushshe.new_picture("red", "RGB")
+```
+
++ **rotate(degree)**
+
++ **other_bg_color()**
+
++ **change_color(new_color)**
+
++ **crop_picture(x1, y1, x2, y2)**
+
++ **open_from_file()**
+
++ **flip_brush_colors()**
+
++ **remove_white_background()**
+
 So far, the ability to write add-ons is experimental, and what you want may be unavailable.
