@@ -2,7 +2,7 @@
 
 Starting from version 2.5.0 codename "Xalapa", it is possible to write add-ons for Brushshe in Python.
 
-## How to launch addon?
+## How to launch add-on?
 
 In the top menu, click **"More"** -> **"Run addon"**. In the file dialog, select the add-on file with the `.py` extension.
 
