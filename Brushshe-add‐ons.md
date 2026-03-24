@@ -18,6 +18,8 @@ def register(brushshe):
     brushshe.draw_line(100, 100, 200, 200)
 ```
 
+More code examples are available [here](https://github.com/limafresh/Brushshe/wiki/Add%E2%80%90ons-code-examples).
+
 ## Supported functions
 
 + **draw_line(x1, y1, x2, y2)**
@@ -45,5 +47,7 @@ brushshe.new_picture("red", "RGB")
 + **flip_brush_colors()**
 
 + **remove_white_background()**
+
++ **set_addon_tool_size(size)**
 
 So far, the ability to write add-ons is experimental, and what you want may be unavailable.
