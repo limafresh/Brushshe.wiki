@@ -4,7 +4,7 @@ Starting from version 2.5.0 codename "Xalapa", it is possible to write add-ons f
 
 ## How to launch add-on?
 
-In the top menu, click **"More"** -> **"Run addon"**. In the file dialog, select the add-on file with the `.py` extension.
+In the top menu, click **"More"** -> **"Run add-on"**. In the file dialog, select the add-on file with the `.py` extension.
 
 > [!WARNING]
 > Make sure that add-on is safe and that you trust it.
