@@ -1,7 +1,7 @@
 ## 2.5.0 codename "Xalapa" (in develop)
 - Added Italian language
 - Support for displaying image names and renaming images has been added to the gallery
-- Fixed bug after exiting the selection feature and scroll bug
+- Fixed bug after exiting the selection feature, scroll bug and screenshot bug
 - Refactored project structure
 - Added experimental for add-ons, written in Python
 
