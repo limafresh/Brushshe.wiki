@@ -20,7 +20,7 @@ def register(brushshe):
 
 More code examples are available [here](https://github.com/limafresh/Brushshe/wiki/Add%E2%80%90ons-code-examples).
 
-## Supported functions
+## Functions
 
 + **draw_line(x1, y1, x2, y2)**
 
@@ -49,5 +49,23 @@ brushshe.new_picture("red", "RGB")
 + **remove_white_background()**
 
 + **set_addon_tool_size(size)**
+
+## Variables
+
++ **tool_config_docker**
+
+A place where you can add widgets, for example, buttons:
+
+```python
+import customtkinter as ctk
+
+def register(brushshe):
+    btn = ctk.CTkButton(brushshe.tool_config_docker, text="My button")
+    btn.pack(side=ctk.LEFT, padx=1)
+```
+
+<img width="990" height="888" alt="image" src="https://github.com/user-attachments/assets/7828d96b-59da-4795-8d41-f33bf70d8ec5" />
+
++ **canvas**
 
 So far, the ability to write add-ons is experimental, and what you want may be unavailable.
