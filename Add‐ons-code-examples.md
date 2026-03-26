@@ -26,7 +26,8 @@ def register(brushshe):
 
         brushshe.draw_line(int(x1), int(y1), int(x2), int(y2))
 ```
-<img width="640" height="480" alt="feb92ab4-35b8-4cec-97f7-a7c12d9d088a" src="https://github.com/user-attachments/assets/a6a66a72-b603-4974-9713-2af58c76b5b8" />
+
+![star.py](https://github.com/user-attachments/assets/a6a66a72-b603-4974-9713-2af58c76b5b8)
 
 ## Heart
 ```python
@@ -52,4 +53,5 @@ def register(brushshe):
 
         brushshe.draw_line(int(x1), int(y1), int(x2), int(y2))
 ```
-<img width="640" height="480" alt="16c0c545-bc55-4d5e-ad51-2b461d05df26" src="https://github.com/user-attachments/assets/16f65f6d-5a68-4fa8-951e-30b8e2082c74" />
+
+![heart.py](https://github.com/user-attachments/assets/16f65f6d-5a68-4fa8-951e-30b8e2082c74)
