@@ -64,7 +64,7 @@ def register(brushshe):
     btn.pack(side=ctk.LEFT, padx=1)
 ```
 
-<img width="990" height="888" alt="image" src="https://github.com/user-attachments/assets/7828d96b-59da-4795-8d41-f33bf70d8ec5" />
+![screenshot](https://github.com/user-attachments/assets/7828d96b-59da-4795-8d41-f33bf70d8ec5)
 
 + **canvas**
 
