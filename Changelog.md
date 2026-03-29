@@ -1,3 +1,7 @@
+## 2.6.0 codename "Yerevan" (in develop)
+- Refactored code related to GUI
+- Fixed a visual bug where in Windows OS the Toplevel had the CustomTkinter logo instead of the Brushshe logo
+
 ## 2.5.0 codename "Xalapa" (current version)
 - Added Italian language
 - Support for displaying image names and renaming images has been added to the gallery
