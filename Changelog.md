@@ -1,6 +1,7 @@
 ## 2.6.0 codename "Yerevan" (in develop)
 - Refactored code related to GUI
 - Fixed a visual bug where in Windows OS the Toplevel had the CustomTkinter logo instead of the Brushshe logo
+- The menu has been reorganized and simplified, some of it moved to the Settings window
 
 ## 2.5.0 codename "Xalapa" (current version)
 - Added Italian language
