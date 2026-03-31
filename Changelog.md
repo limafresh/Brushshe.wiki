@@ -4,6 +4,7 @@
 - The menu has been reorganized and simplified, some of it moved to the Settings window
 - The custom filedialog has been replaced with the filedialog from tkinter
 - Added Add-on Manager
+- Added number of images in My Gallery
 
 ## 2.5.0 codename "Xalapa" (current version)
 - Added Italian language
