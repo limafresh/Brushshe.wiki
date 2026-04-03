@@ -1,4 +1,4 @@
-Starting from version 2.6.0 codename "Yerevan", you can change the order of the buttons in the left toolbar through a JSON config. Download [the sample](https://github.com/limafresh/Brushshe/blob/main/Brushshe/assets/configs/left_toolbar.json) and modify it.
+Starting from version 2.6.0 codename "Yerevan", you can change the order of the buttons in the left toolbar through a JSON config. Download [the sample](https://github.com/limafresh/Brushshe/blob/main/Brushshe/assets/configs/left_toolbar.json) and modify it. Then select your config file in the **File** > **Import left toolbar config from file** menu.
 
 ## Values
 
