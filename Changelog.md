@@ -1,4 +1,4 @@
-## 2.6.0 codename "Yerevan" (in develop)
+## 2.6.0 codename "Yerevan" (current version)
 - Refactored code
 - Fixed a visual bug where in Windows OS the Toplevel had the CustomTkinter logo instead of the Brushshe logo
 - The menu has been reorganized and simplified, some of it moved to the Settings window
@@ -8,7 +8,7 @@
 - Added support for changing the left toolbar via JSON configs
 - Fixed a bug where undoing did not change the text on the button if the previous version had a different size
 
-## 2.5.0 codename "Xalapa" (current version)
+## 2.5.0 codename "Xalapa"
 - Added Italian language
 - Support for displaying image names and renaming images has been added to the gallery
 - Fixed bug after exiting the selection feature, scroll bug and screenshot bug
