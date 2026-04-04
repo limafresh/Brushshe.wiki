@@ -6,6 +6,7 @@
 - Added Add-on Manager
 - Added number of images in My Gallery
 - Added support for changing the left toolbar via JSON configs
+- Fixed a bug where undoing did not change the text size on the button if the previous version had a different size
 
 ## 2.5.0 codename "Xalapa" (current version)
 - Added Italian language
