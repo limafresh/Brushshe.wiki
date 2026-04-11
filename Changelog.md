@@ -1,11 +1,11 @@
-## 2.7.0 codename "Zviahel" (in develop)
+## 2.7.0 codename "Zviahel" (current version)
 - Fixed bugs
 - Support for metadata has been added in add-ons
 - The addon uninstall button color is set to white in all themes
 - Tools have been returned to the menubar
 - Added button "Reset left toolbar config"
 
-## 2.6.0 codename "Yerevan" (current version)
+## 2.6.0 codename "Yerevan"
 - Refactored code
 - Fixed a visual bug where in Windows OS the Toplevel had the CustomTkinter logo instead of the Brushshe logo
 - The menu has been reorganized and simplified, some of it moved to the Settings window
