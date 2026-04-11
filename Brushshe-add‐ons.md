@@ -26,7 +26,7 @@ Starting from version 2.7.0 "Zviahel", you can add an optional `metadata` dictio
 ```python
 metadata = {
     "author": "Bill Smith",
-    "version": 0.7,
+    "version": "0.7",
     "description": "Awesome paint tool"
 }
 
