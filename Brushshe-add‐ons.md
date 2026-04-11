@@ -20,6 +20,20 @@ def register(brushshe):
 
 More code examples are available [here](https://github.com/limafresh/Brushshe/wiki/Add%E2%80%90ons-code-examples).
 
+## Metadata
+Starting from version 2.7.0 "Zviahel", you can add an optional `metadata` dictionary. If you add it, it will be displayed in the Add-on Manager.
+
+```python
+metadata = {
+    "author": "Bill Smith",
+    "version": 0.7,
+    "description": "Awesome paint tool"
+}
+
+def register(brushshe):
+    # etc
+```
+
 ## Functions
 
 + **draw_line(x1, y1, x2, y2)**
