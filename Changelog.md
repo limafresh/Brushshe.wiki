@@ -1,3 +1,6 @@
+## 2.8.0 codename "Astana" (in develop)
+- Added export palette feature
+
 ## 2.7.0 codename "Zviahel" (current version)
 - Fixed bugs
 - Support for metadata has been added in add-ons
