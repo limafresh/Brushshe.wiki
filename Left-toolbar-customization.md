@@ -6,6 +6,17 @@ Starting from version 2.6.0 codename "Yerevan", you can change the order of the 
 
 ### Tools list
 
+- **item**: tool technical name or `separator`
+- **name** is tooltip text.
+  ```json
+  "name": {"text": "Brush", "translate": true}
+  ```
+  - **text**: name text
+  - **translate**: whether the name should be translated according to the Brushshe locale
+- **notShowHotkey**: true or false
+
+### Tools list (before 2.8.0 "Astana")
+
 - **type**: `button` or `separator`
 - **name**: tool name, it is displayed in the top toolbar, with a translation, if one exists in the locale
 - **action**: button command
