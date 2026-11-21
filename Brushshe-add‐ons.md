@@ -59,6 +59,7 @@ brushshe.new_picture("red", "RGB")
 + **update_canvas()**
 + **record_action()**
 + **get_contrast_color()**
++ **canvas_to_pict_xy()**
 
 ## Variables
 
