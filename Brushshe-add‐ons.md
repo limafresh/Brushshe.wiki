@@ -1,5 +1,3 @@
-# Brushshe add-ons
-
 Starting from version 2.5.0 codename "Xalapa", it is possible to write add-ons for Brushshe in Python.
 
 ## Running an add-on
