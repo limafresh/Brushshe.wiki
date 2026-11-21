@@ -2,7 +2,7 @@
 
 Starting from version 2.5.0 codename "Xalapa", it is possible to write add-ons for Brushshe in Python.
 
-## How to launch add-on?
+## Running an add-on
 
 In the top menu, click **"More"** -> **"Run add-on"**. In the file dialog, select the add-on file with the `.py` extension.
 
@@ -11,7 +11,7 @@ In the top menu, click **"More"** -> **"Run add-on"**. In the file dialog, selec
 
 ## Creating your own add-on
 
-Minimal example that draw line (`example.py`):
+Minimal example that draws a line (`example.py`):
 
 ```python
 def register(brushshe):
@@ -27,21 +27,20 @@ Starting from version 2.7.0 "Zviahel", you can add an optional `metadata` dictio
 metadata = {
     "author": "Bill Smith",
     "version": "0.7",
-    "description": "Awesome paint tool"
+    "description": "Awesome paint tool",
+    # Since 2.9.0 "Bucharest"
+    "tool": ["Heart", 2, 1, 50, "cross"] # 1) tool name 2) brush thickness 3) from (brush thickness) 4) to 5) cursor
 }
 
 def register(brushshe):
-    # etc
+    do_something()
 ```
 
 ## Functions
 
 + **draw_line(x1, y1, x2, y2)**
-
 + **undo()**
-
 + **redo()**
-
 + **new_picture(color, mode)**
 
 ```python
@@ -49,20 +48,19 @@ brushshe.new_picture("red", "RGB")
 ```
 
 + **rotate(degree)**
-
 + **other_bg_color()**
-
 + **change_color(new_color)**
-
 + **crop_picture(x1, y1, x2, y2)**
-
 + **open_from_file()**
-
 + **flip_brush_colors()**
-
 + **remove_white_background()**
-
 + **set_addon_tool_size(size)**
+
+### Since 2.9.0 "Bucharest"
+
++ **update_canvas()**
++ **record_action()**
++ **get_contrast_color()**
 
 ## Variables
 
@@ -77,8 +75,6 @@ def register(brushshe):
     btn = ctk.CTkButton(brushshe.tool_config_docker, text="My button")
     btn.pack(side=ctk.LEFT, padx=1)
 ```
-
-![screenshot](https://github.com/user-attachments/assets/7828d96b-59da-4795-8d41-f33bf70d8ec5)
 
 + **canvas**
 
