@@ -56,10 +56,8 @@ brushshe.new_picture("red", "RGB")
 
 ### Since 2.9.0 "Bucharest"
 
-+ **update_canvas()**
 + **record_action()**
 + **get_contrast_color()**
-+ **canvas_to_pict_xy()**
 
 ## Variables
 
