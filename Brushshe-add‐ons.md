@@ -16,8 +16,6 @@ def register(brushshe):
     brushshe.draw_line(100, 100, 200, 200)
 ```
 
-More code examples are available [here](https://github.com/limafresh/Brushshe/wiki/Add%E2%80%90ons-code-examples).
-
 ## Metadata
 Starting from version 2.7.0 "Zviahel", you can add an optional `metadata` dictionary. If you add it, it will be displayed in the Add-on Manager.
 
