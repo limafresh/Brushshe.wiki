@@ -14,6 +14,9 @@ Minimal example that draws a line (`example.py`):
 ```python
 def register(brushshe):
     brushshe.draw_line(100, 100, 200, 200)
+    # Since 2.9.0 "Bucharest"
+    brushshe.canvas.update_canvas()  # Prior to version 2.9.0, these features did not exist, and the line would not appear on a scaled-down canvas
+    brushshe.record_action()  # So that an action can be undone or redone
 ```
 
 ## Metadata
@@ -37,10 +40,11 @@ def register(brushshe):
 + **draw_line(x1, y1, x2, y2)**
 + **undo()**
 + **redo()**
-+ **new_picture(color, mode)**
++ **new_picture(color, mode, size)**
 
 ```python
-brushshe.new_picture("red", "RGB")
+brushshe.new_picture("red", "RGB", (400, 400))
+brushshe.new_picture("red", "RGB")  # Before 2.9.0 "Bucharest"
 ```
 
 + **rotate(degree)**
@@ -68,7 +72,7 @@ import customtkinter as ctk
 
 def register(brushshe):
     btn = ctk.CTkButton(brushshe.tool_config_docker, text="My button")
-    btn.pack(side=ctk.LEFT, padx=1)
+    btn.pack(side="left", padx=1)
 ```
 
 + **canvas**
