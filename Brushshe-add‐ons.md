@@ -37,7 +37,7 @@ def register(brushshe):
 
 ## Functions
 
-+ **draw_line(x1, y1, x2, y2)**
++ **draw_line(x1, y1, x2, y2)** (Since 2.9.0 "Bucharest" the optional **color** parameter is supported)
 + **undo()**
 + **redo()**
 + **new_picture(color, mode, size)**
