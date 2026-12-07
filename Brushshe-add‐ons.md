@@ -61,6 +61,7 @@ brushshe.new_picture("red", "RGB")  # Before 2.9.0 "Bucharest"
 + **record_action()**
 + **get_contrast_color()**
 + **get_tool_size()**
++ **snap_to_square(x1, y1, x2, y2)**
 
 ## Variables
 
