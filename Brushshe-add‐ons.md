@@ -1,5 +1,5 @@
 > [!NOTE]
-> This document is written for Brushshe 2.9.0 "Bucharest" and later versions.
+> This document is written for Brushshe 2.9.0 "Bucharest" and later versions. For older versions, the add-on system turned out to be faulty.
 
 Starting from version 2.5.0 codename "Xalapa", it is possible to write add-ons for Brushshe in Python.
 
