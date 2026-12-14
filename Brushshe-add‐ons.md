@@ -39,22 +39,13 @@ def register(brushshe):
 ## Functions
 
 + **draw_line(x1: float, y1: float, x2: float, y2: float, color: str | None = None)**
-+ **undo()**
-+ **redo()**
 + **new_picture(color: str = "#FFFFFF", mode: str = "RGB", size: tuple[int, int] = (640, 480))**
 
 ```python
 brushshe.new_picture("red", "RGB", (400, 400))
 ```
 
-+ **rotate(degree: int)**
-+ **other_bg_color()**
-+ **change_color(new_color: str)**
 + **crop_picture(x1: float, y1: float, x2: float, y2: float)**
-+ **open_from_file()**
-+ **flip_brush_colors()**
-+ **remove_white_background()**
-+ **set_addon_tool_size(size: int)**
 + **record_action()**
 + **get_contrast_color() -> str**
 + **get_tool_size() -> int**
