@@ -27,7 +27,9 @@ metadata = {
     "author": "Bill Smith",
     "version": "0.7",
     "description": "Awesome paint tool",
-    "tool": ["Heart", 2, 1, 50, "cross"]  # 1) tool name 2) brush thickness 3) from (brush thickness) 4) to 5) cursor
+    # Adds a slider for changing the tool size to the top bar;
+    # 1) tool name 2) tool thickness 3) from (tool thickness) 4) to 5) cursor.
+    "tool": ["Heart", 2, 1, 50, "cross"]
 }
 
 def register(brushshe):
