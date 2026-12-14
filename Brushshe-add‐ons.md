@@ -38,7 +38,7 @@ def register(brushshe):
 
 ## Functions
 
-+ **draw_line(x1: float, y1: float, x2: float, y2: float, color: str | None = None)**
++ **draw_line(x1: float, y1: float, x2: float, y2: float, color: str | None = None, thickness: float | None = None)**
 + **new_picture(color: str = "#FFFFFF", mode: str = "RGB", size: tuple[int, int] = (640, 480))**
 
 ```python
