@@ -34,31 +34,31 @@ def register(brushshe):
 
 ## Functions
 
-+ **draw_line(x1, y1, x2, y2[, color])**
++ **draw_line(x1: float, y1: float, x2: float, y2: float, color: str | None = None)**
 + **undo()**
 + **redo()**
-+ **new_picture([color[, mode[, size]]])**
++ **new_picture(color: str = "#FFFFFF", mode: str = "RGB", size: tuple[int, int] = (640, 480))**
 
 ```python
 brushshe.new_picture("red", "RGB", (400, 400))
 ```
 
-+ **rotate(degree)**
-+ **other_bg_color()**
-+ **change_color(new_color)**
-+ **crop_picture(x1, y1, x2, y2)**
++ **rotate(degree: int)**
++ **new_picture_with_color()**
++ **change_color(new_color: str)**
++ **crop_picture(x1: float, y1: float, x2: float, y2: float)**
 + **open_from_file()**
 + **flip_brush_colors()**
 + **remove_white_background()**
-+ **set_addon_tool_size(size)**
++ **set_addon_tool_size(size: int)**
 + **record_action()**
-+ **get_contrast_color()**
-+ **get_tool_size()**
-+ **snap_to_square(x1, y1, x2, y2)**
++ **get_contrast_color() -> str**
++ **get_tool_size() -> int**
++ **snap_to_square(x0: float, y0: float, x1: float, y1: float) -> tuple[float, float]**
 
 ## Variables
 
-+ **tool_config_docker**
++ **tool_config_docker: customtkinter.CTkFrame**
 
 A place where you can add widgets, for example, buttons:
 
@@ -70,4 +70,4 @@ def register(brushshe):
     btn.pack(side="left", padx=1)
 ```
 
-+ **canvas**
++ **[canvas](https://github.com/limafresh/Brushshe/blob/develop/Brushshe/ui/br_canvas.py): BrCanvas**
