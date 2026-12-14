@@ -49,6 +49,7 @@ brushshe.new_picture("red", "RGB", (400, 400))
 + **record_action()**
 + **get_contrast_color() -> str**
 + **get_tool_size() -> int**
++ **get_brush_shape() -> str**
 + **snap_to_square(x0: float, y0: float, x1: float, y1: float) -> tuple[float, float]**
 
 ## Variables
