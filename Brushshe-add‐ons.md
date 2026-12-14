@@ -27,14 +27,14 @@ metadata = {
     "author": "Bill Smith",
     "version": "0.7",
     "description": "Awesome paint tool",
-    "tool": ["Heart", 2, 1, 50, "cross"]  # Adds a slider for changing the tool size to the top bar
+    "tool": ("Heart", 2, 1, 50, "cross")  # Adds a slider for changing the tool size to the top bar
 }
 
 def register(brushshe):
     do_something()
 ```
 
-### "tool" field items
+### "tool" tuple items
 
 1. Tool name: *str*
 2. Tool thickness: *int | None*
