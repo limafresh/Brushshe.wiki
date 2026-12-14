@@ -18,6 +18,8 @@ def register(brushshe):
     brushshe.record_action()  # Optional. Saves the action to history for undo/redo.
 ```
 
+Just 4 lines! 😀
+
 ## Metadata
 
 ```python
