@@ -65,4 +65,4 @@ def register(brushshe):
     btn.pack(side="left", padx=1)
 ```
 
-+ **[canvas](https://github.com/limafresh/Brushshe/blob/develop/Brushshe/ui/br_canvas.py): BrCanvas**
++ **canvas: [BrCanvas](https://github.com/limafresh/Brushshe/blob/main/Brushshe/ui/br_canvas.py)**
