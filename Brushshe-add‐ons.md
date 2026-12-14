@@ -48,7 +48,7 @@ brushshe.new_picture("red", "RGB", (400, 400))
 ```
 
 + **rotate(degree: int)**
-+ **new_picture_with_color()**
++ **other_bg_color()**
 + **change_color(new_color: str)**
 + **crop_picture(x1: float, y1: float, x2: float, y2: float)**
 + **open_from_file()**
