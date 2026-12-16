@@ -20,6 +20,8 @@ def register(brushshe):
 
 Just 4 lines! 😀
 
+You can view examples of add-ons [here](https://github.com/limafresh/Brushshe/tree/main/Brushshe/addons).
+
 ## Metadata
 
 ```python
